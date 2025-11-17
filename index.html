@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizados de Festa</title>
+    <!-- Link para o Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; /* Habilita a rolagem suave */
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(230, 9, 9);
+            z-index: 100;
+        }
+
+        .navbar a {
+            color: white;
+        }
+
+        .navbar a:hover {
+            color: #e07a8b;
+        }
+
+        .navbar-brand img {
+            height: 40px; /* Ajuste o tamanho da logo */
+            width: auto;
+        }
+
+        /* Estilo da Hero Section */
+.hero-section {
+    background: url('https://via.placeholder.com/1600x600/aaa/ffffff?text=Sua+Festa+Personalizada') center center no-repeat;
+    background-size: cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    padding-top: 10px;
+}
+
+/* Overlay suave sobre o fundo */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35); /* escurece levemente o fundo */
+    z-index: 1;
+}
+
+/* Imagem da Hero com efeito flutuante */
+.hero-img {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    transform: translateY(-10px);
+    transition: transform 0.3s ease;
+}
+
+.hero-img:hover {
+    transform: translateY(-15px) scale(1.03); /* efeito leve ao passar o mouse */
+}
+
+        .hero-section {
+            background: url('https://via.placeholder.com/1600x600/aaa/ffffff?text=Sua+Festa+Personalizada') center center no-repeat;
+            background-size: cover;
+
+            color: white;
+            text-align: center;
+            padding-top: 150px;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+        }
+
+        .hero-section p {
+            font-size: 1.25rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: #333;
+        }
+
+        .services-section,
+        .about-section {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+
+        .services-section .service-card,
+        .about-section .about-card {
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .footer {
+            background-color: #222;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .service-card img,
+        .about-card img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .cta-button {
+            background-color: #075814;
+            color: white;
+            padding: 10px 10px;
+            font-size: 1.25rem;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+
+        .cta-button {
+            background-color: #471e05;
+            color: white;
+            padding: 10px 10px;
+            font-size: 1.25rem;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Barra de Navegação -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <!-- Logo e nome do site -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="IMG/logo2.png" alt="Logo" /> <!-- Substitua com a URL da sua logo -->
+                <span class="ms-2">Val Cereja Confeitaria</span> <!-- Texto ao lado da logo -->
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Variedades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Receitas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Feedbacks</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+        <img src="IMG/logo.jpg" class="d-block w-100" alt="60">
+        </div>
+    </div>
+    </div>
+
+    <!-- Seção Hero -->
+    <section id="home" class="hero-section">
+        <div class="">
+
+            <a href="#produtos" class="cta-button">Conheça nossas variedades</a>
+        </div>
+    </section>
+
+    <!-- Seção de Produtos -->
+    <section id="produtos" class="services-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card service-card">
+                        <img src="IMG/bolos.jpg" class="card-img-top" alt="Produto 1">
+                        <div class="card-body">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card">
+                        <img src="IMG/morango-do-amor 2.jpg" class="card-img-top" alt="Produto 2">
+                        <div class="card-body">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card">
+                        <img src="IMG/Cupcake de doce de leite.webp" class="card-img-top" alt="Produto 3">
+                        <div class="card-body">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <a href="#produtos" class="cta-button">Receitas Simples</a>
+            <p></p>
+            <p></p>
+            <div class="card mb-3" style="max-width: 540px;">
+    <div class="row g-0">
+        <div class="col-md-4">
+        <img src="IMG/bolo de laranja.webp" class="img-fluid rounded-start" alt="...">
+        </div>
+        <div class="col-md-8">
+        <div class="card-body">
+            <p class="card-text">Bolo de laranja simples:
+Ingredientes (10 porções)
+3 ovos;
+1 xícara (chá) de óleo;                   
+3 xícaras (chá) de farinha de trigo</p>
+<p></p>
+Ingredientes para a calda:
+Suco de 1 laranja;
+Suco de 2 laranjas; 
+2 xícaras (chá) de açúcar;
+1 colher (sopa) de fermento em pó;
+2 colheres (sopa) de açúcar.
+<p></p>
+Modo de preparo:
+1. Bata no liquidificador ou na batedeira os ovos, 
+o suco da laranja, o óleo e o açúcar.
+2. Depois despeje em uma tigela e junte com a farinha e o fermento,
+bata tudo junto até a massa ficar homogênea.
+3. Coloque em uma assadeira com furo untada com manteiga 
+e farinha e leve para o forno.
+4. Asse em forno médio, preaquecido, 
+por cerca de 40 minutos ou até dourar.
+<p></p>
+Calda:
+Fervente o suco da laranja com o açúcar em uma panela pequena, 
+depois é só derramar em cima do bolo desenformado.
+        </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- Seção Hero -->
+<section id="home" class="hero-section position-relative">
+    <div class="container text-center position-relative" style="z-index: 2;">
+        <h1>Sobre Nós</h1>
+        A confeitaria é conhecida principalmente por seus bolos artísticos e doces personalizados, 
+        ideais para festas e eventos. Cada sobremesa é feita com ingredientes frescos e selecionados, e a equipe valoriza muito a estética — 
+        afinal, comer também é uma experiência visual.
+    </div>
+
+    <div class="card-group">
+    <div class="card float-start">
+        <img src="IMG/Amanda.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <p class="card-text"><small class="text-muted">Amanda - cliente ficxa desde a sua primeira compra</small></p>
+        <p class="card-text"><small class="text-muted">“Com certeza a qualidade dos ingredientes,o sabor dos doces...
+foi o que fez com que eu comprasse mais vezes com a Val. 
+Recomendo a todos!”</small></p>
+        </div>
+    </div>
+    <div class="card float-center">
+        <img src="IMG/ricardo.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+        <p class="card-text"><small class="text-muted">Ricardo - fez a sua compra para o aniversário do filho</small></p>
+        <p class="card-text"><small class="text-muted">“Executei a minha compra para o aniversário do meu filho de 6 anos! 
+        O bolo veio super bem embalado, decorado da forma como foi pedido e o sabor estava delicioso.”</small></p>
+        </div>
+    </div>
+    <div class="card float-end">
+        <img src="IMG/lavinia.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content.</p>
+        <p class="card-text"><small class="text-muted">Lavinia - fez a sua compra simples, para matar a sua vontade de doce antes da aula</small></p>
+        <p class="card-text"><small class="text-muted">“Acho que todos da minha idade, sempre sentem aquela vontade avassaladora, de um doce após a aula. 
+        Desde que passei na val para comprar um simples cone, não parei de ir mais lá e ainda indiguei para minhas amigas da faculdade.”</small></p>
+        </div>
+    </div>
+    </div>
+
+    <!-- Overlay suave para o fundo -->
+    <div class="hero-overlay"></div>
+</section>
+
+    <!-- Seção de Contato com Formulário -->
+    <section id="contato" class="footer">
+        <div class="container">
+            <h3>Para mais informações entre em contato conosco</h3>
+            <!-- Formulário de Contato -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="IMG/insta.jpg" alt="Logo">
+                <p></p>
+                <img src="IMG/whats.png" alt="Logo">
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <p>@valcereijaconfeitaria.</p>
+        <p><a href="mailto:@valcereijaconfeitaria.com"></a></p>
+    </footer>
+
+    <!-- Scripts do Bootstrap 5 -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
